@@ -1,0 +1,232 @@
+@import './reset.css';
+
+@font-face {
+	font-family: 'SF Pro Display';
+	src: url('fonts/SF-Pro-Display-Regular.otf') format('opentype');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'SF Pro Display';
+	src: url('fonts/SF-Pro-Display-Medium.otf') format('opentype');
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'SF Pro Display';
+	src: url('../fonts/SF-Pro-Display-Bold.otf') format('opentype');
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'SF Pro Display';
+	src: url('fonts/SF-Pro-Display-Black.otf') format('opentype');
+	font-weight: 900;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'SF Pro Display';
+	src: url('fonts/SF-Pro-Display-BlackItalic.otf') format('opentype');
+	font-weight: 900;
+	font-style: italic;
+	font-display: swap;
+}
+
+
+:root {
+	--dark: #000;
+	--grey: #a5a2ac;
+	--accent: #d1cdda;
+	--grey-light: #f4f6fb;
+	--white: #fff;
+
+	--font-family: "SF Pro Display", sans-serif;
+	--second-family: "Unbounded", sans-serif;
+}
+
+* {
+	outline: none;
+	box-sizing: border-box;
+}
+
+body {
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 150%;
+	min-width: 320px;
+	position: relative;
+	font-family: var(--font-family);
+	overflow-x: hidden;
+	color: var(--dark);
+	background-color: var(--white);
+}
+
+a {
+	text-decoration: none;
+}
+
+.btn {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-transform: uppercase;
+	max-width: fit-content;
+	border-radius: 60px;
+
+	height: 56px;
+
+	font-weight: 500;
+	font-size: 16px;
+	line-height: 150%;
+	color: var(--dark);
+	overflow: hidden;
+	transition: .3s ease;
+}
+
+.btn--border {
+	border: 1px solid var(--dark);
+	padding: 0px 64px;
+	background: transparent;
+}
+
+
+.btn--border::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background-color: var(--dark);
+	transform: scaleY(0);
+	transform-origin: bottom;
+	transition: transform 0.35s ease;
+	z-index: -1;
+}
+
+.btn--border:hover::before {
+	transform: scaleY(1);
+}
+
+.btn--border:hover {
+	color: var(--white)
+}
+
+
+.header {
+	padding: 34px 0;
+}
+
+.container {
+	max-width: 100%;
+	width: 100%;
+	padding: 0 80px;
+	margin: 0 auto;
+}
+
+.header__inner {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 30px;
+}
+
+.header__col {
+	display: flex;
+	align-items: center;
+}
+
+.header__col_left {
+	gap: 48px;
+}
+
+.header-burger {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	cursor: pointer;
+}
+
+.header-burger>span {
+	color: var(--grey);
+	text-transform: uppercase;
+}
+
+.header-burger__icon {
+	z-index: 5;
+	display: block;
+	position: relative;
+	width: 36px;
+	height: 14px;
+	cursor: pointer;
+
+	span,
+	span::before,
+	span::after {
+		left: 0;
+		position: absolute;
+		height: 1px;
+		width: 100%;
+		transition: all 0.3s ease;
+		background-color: var(--dark);
+	}
+
+	span::before,
+	span::after {
+		content: "";
+	}
+
+	span::before {
+		top: -5px;
+	}
+
+	span::after {
+		bottom: -5px;
+	}
+
+	span {
+		top: 50%;
+		transform: scale(1) translate(0px, -50%);
+	}
+}
+
+.header-burger__icon.active {
+	span {
+		transform: scale(0) translate(0px, -50%);
+	}
+
+	span::after {
+		bottom: 50%;
+		transform: rotate(45deg) translate(0px, 50%);
+	}
+
+	span::before {
+		top: 50%;
+		transform: rotate(-45deg) translate(0px, -50%);
+	}
+}
+
+.header__col_center {}
+
+.header-logo {}
+
+.header__col_right {
+	gap: 64px;
+}
+
+.phone {
+	color: var(--grey);
+	font-weight: 500;
+	text-transform: uppercase;
+	transition: .3s ease;
+}
+
+.phone:hover {
+	color: var(--dark);
+}
