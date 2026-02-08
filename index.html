@@ -6,6 +6,7 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Document</title>
 
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
 	<link rel="stylesheet" href="./assets/css/style.css">
 </head>
 
@@ -24,7 +25,10 @@
 							<span>меню</span>
 						</div>
 
-						<a href="#" class="btn btn--border">выбрать квартиру</a>
+						<a href="#" class="blob-btn">
+							<span class="blob-btn__blob"></span>
+							<span class="blob-btn__label">выбрать квартиру</span>
+						</a>
 					</div>
 					<div class="header__col header__col_center">
 						<div class="header-logo">
@@ -33,15 +37,305 @@
 					</div>
 					<div class="header__col header__col_right">
 						<a href="tel:+7863204-60-92" class="phone">+7 863 204-60-92</a>
-						<a href="#" class="btn">заказать звонок</a>
+						<a href="tel:+7863204-60-92" class="phone-mob">
+							<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path
+									d="M22.0004 16.9201V19.9201C22.0016 20.1986 21.9445 20.4743 21.8329 20.7294C21.7214 20.9846 21.5577 21.2137 21.3525 21.402C21.1473 21.5902 20.905 21.7336 20.6412 21.8228C20.3773 21.912 20.0978 21.9452 19.8204 21.9201C16.7433 21.5857 13.7874 20.5342 11.1904 18.8501C8.77425 17.3148 6.72576 15.2663 5.19042 12.8501C3.5004 10.2413 2.44866 7.27109 2.12042 4.1801C2.09543 3.90356 2.1283 3.62486 2.21692 3.36172C2.30555 3.09859 2.44799 2.85679 2.63519 2.65172C2.82238 2.44665 3.05023 2.28281 3.30421 2.17062C3.5582 2.05843 3.83276 2.00036 4.11042 2.0001H7.11042C7.59573 1.99532 8.06621 2.16718 8.43418 2.48363C8.80215 2.80008 9.0425 3.23954 9.11042 3.7201C9.23704 4.68016 9.47187 5.62282 9.81042 6.5301C9.94496 6.88802 9.97408 7.27701 9.89433 7.65098C9.81457 8.02494 9.62928 8.36821 9.36042 8.6401L8.09042 9.9101C9.51398 12.4136 11.5869 14.4865 14.0904 15.9101L15.3604 14.6401C15.6323 14.3712 15.9756 14.1859 16.3495 14.1062C16.7235 14.0264 17.1125 14.0556 17.4704 14.1901C18.3777 14.5286 19.3204 14.7635 20.2804 14.8901C20.7662 14.9586 21.2098 15.2033 21.527 15.5776C21.8441 15.9519 22.0126 16.4297 22.0004 16.9201Z"
+									fill="black" />
+							</svg>
+						</a>
+						<a href="#" class="btn btn-text-swap">
+							<span class="btn__text">
+								заказать звонок
+							</span>
+						</a>
 					</div>
 				</div>
 			</div>
 		</header>
 
-	</div>
+		<div class="burger-menu">
+			<div class="burger-menu__inner">
+				<div class="burger-menu__img">
+					<picture>
+						<source srcset="./assets/images/burger-menu.png 2x">
+						<img src="./assets/images/burger-menu.png" alt="">
+					</picture>
+				</div>
+				<div class="burger-menu__nav">
+					<nav class="nav">
+						<div class="nav-item">
+							<span>микрорайон</span>
+							<a href="#">выбрать квартиру</a>
+						</div>
+						<div class="nav-item">
+							<span>дом в продаже</span>
+							<a href="#">литер 7.1</a>
+							<a href="#">литер 7.2</a>
+						</div>
+						<div class="nav-item">
+							<span>югстройинвест</span>
+							<a href="#">о компании</a>
+							<a href="#">новости</a>
+							<a href="#">памятка дольщику</a>
+						</div>
+						<div class="nav-item">
+							<span>способы оплаты</span>
+							<a href="#">ипотека</a>
+							<a href="#">рассрочка</a>
+							<a href="#">материнский капитал</a>
+						</div>
+						<div class="nav-item">
+							<span>акции</span>
+							<a href="#">военная ипотека</a>
+							<a href="#">ипотека от 4,8%</a>
+							<a href="#">рассрочка со сниженным ПВ до 20%</a>
+							<a href="#">квартиры по спеццене</a>
+						</div>
+					</nav>
+				</div>
+			</div>
+		</div>
 
+		<main class="main">
+			<section class="main-screen">
+				<div class="container">
+					<div class="main-screen__inner">
+						<div class="main-screen__img">
+							<picture>
+								<source srcset="./assets/images/main-screen.png 2x">
+								<img src="./assets/images/main-screen.png" alt="Кластер 10">
+							</picture>
+						</div>
+						<div class="main-screen__info main-info">
+							<div class="main-info__column">
+								<ul>
+									<li>Спортивный комплекс рядом</li>
+									<li>Школа у дома</li>
+									<li>Перспективный район</li>
+								</ul>
+								<p>
+									ПРОДАЖА УМНЫХ КВАРТИР ОТКРЫТА
+								</p>
+
+								<a href="#" class="btn btn--primary btn-text-swap">
+									<span class="btn__text">Выбрать планировку</span>
+								</a>
+							</div>
+							<div class="main-info__column">
+								<span>Кластер 10</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="about">
+				<div class="container">
+					<div class="about__inner">
+						<div class="about-title decor">
+							<h2>О домах</h2>
+							<p>
+								ПРОДАЖИ КВАРТИР С УМНЫМИ ПЛАНИРОВКАМИ УЖЕ ОТКРЫТЫ.
+							</p>
+						</div>
+						<div class="about-desc">
+							<p>
+								КЛАСТЕР 10 — ЭТО ДВА ЗДАНИЯ, ОБЪЕДИНЕННЫХ ЗАКРЫТЫМ ДВОРОМ. ДЛЯ КОМФОРТА ЖИТЕЛЕЙ НОВОГО КЛАСТЕРА ЗДЕСЬ
+								АКТИВНО ИСПОЛЬЗУЮТСЯ ЦИФРОВЫЕ ТЕХНОЛОГИИ.
+							</p>
+							<ul>
+								<li>
+									<span>2 дома</span>
+									<p>двор без машин</p>
+								</li>
+								<li>
+									<span>6-20 этажей</span>
+									<p>переменная высотность</p>
+								</li>
+								<li>
+									<span>2024 год</span>
+									<p>сдача дома</p>
+								</li>
+								<li>
+									<span>1 ШКОЛА</span>
+									<p>напротив кластера</p>
+								</li>
+							</ul>
+						</div>
+
+
+
+					</div>
+
+					<div class="about__gallery">
+						<div class="about__gallery-track">
+							<div class="gallery-item">
+								<picture>
+									<source srcset="./assets/images/gallery-1.png 2x">
+									<img src="./assets/images/gallery-1.png" alt="Картинки">
+								</picture>
+							</div>
+							<div class="gallery-item">
+								<picture>
+									<source srcset="./assets/images/gallery-2.png 2x">
+									<img src="./assets/images/gallery-2.png" alt="Картинки">
+								</picture>
+							</div>
+
+							<div class="gallery-item">
+								<picture>
+									<source srcset="./assets/images/gallery-3.png 2x">
+									<img src="./assets/images/gallery-3.png" alt="Картинки">
+								</picture>
+							</div>
+						</div>
+
+
+					</div>
+				</div>
+			</section>
+
+			<section class="detail">
+				<div class="container">
+					<div class="detail__inner">
+						<div class="detail-title decor">
+							<h2>Цифровизация <br> <span>в деталях</span></h2>
+							<p>
+								Качественно новый уровень жизни будет обеспечен благодаря внедрению технологий в благоустройство
+								10 кластера.
+							</p>
+						</div>
+
+						<div class="detail__slider">
+							<div class="detail-side">
+								<div class="custom-bullets-container"></div>
+								<div class="detail-side__pag">
+									<div class="custom-pagination"></div>
+								</div>
+								<div class="detail-side__nav">
+									<div class="swiper-button-prev arrow">
+										<svg width="61" height="30" viewBox="0 0 61 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path
+												d="M14 0.648236L1.86662 14.5051H61V15.4949H1.86662L14 29.3518L13.2443 30L0 14.9999L13.2443 0L14 0.648236Z"
+												fill="black" />
+										</svg>
+									</div>
+									<div class="swiper-button-next arrow">
+										<svg width="61" height="30" viewBox="0 0 61 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path
+												d="M47 0.648236L59.1334 14.5051H4.95911e-05V15.4949H59.1334L47 29.3518L47.7557 30L61 14.9999L47.7557 0L47 0.648236Z"
+												fill="black" />
+										</svg>
+									</div>
+								</div>
+							</div>
+
+							<div class="detail__slider-wrapper">
+								<div class="detail-slider swiper">
+									<div class="swiper-wrapper">
+										<div class="swiper-slide detail-slide">
+											<div class="detail-slide__icon">
+												<svg width="160" height="160" viewBox="0 0 160 160" fill="none"
+													xmlns="http://www.w3.org/2000/svg">
+													<g clip-path="url(#clip0_4809_35)">
+														<path
+															d="M133.333 33.3333V26.6667C133.333 23 130.333 20 126.667 20H113.333C109.667 20 106.667 23 106.667 26.6667V33.3333H100V60C100 63.6667 103 66.6667 106.667 66.6667H113.333V113.333C113.333 120.667 107.333 126.667 100 126.667C92.6667 126.667 86.6667 120.667 86.6667 113.333V46.6667C86.6667 31.9333 74.7333 20 60 20C45.2667 20 33.3333 31.9333 33.3333 46.6667V93.3333H26.6667C23 93.3333 20 96.3333 20 100V126.667H26.6667V133.333C26.6667 137 29.6667 140 33.3333 140H46.6667C50.3333 140 53.3333 137 53.3333 133.333V126.667H60V100C60 96.3333 57 93.3333 53.3333 93.3333H46.6667V46.6667C46.6667 39.3333 52.6667 33.3333 60 33.3333C67.3333 33.3333 73.3333 39.3333 73.3333 46.6667V113.333C73.3333 128.067 85.2667 140 100 140C114.733 140 126.667 128.067 126.667 113.333V66.6667H133.333C137 66.6667 140 63.6667 140 60V33.3333H133.333Z"
+															fill="black" />
+													</g>
+													<defs>
+														<clipPath id="clip0_4809_35">
+															<rect width="160" height="160" fill="white" />
+														</clipPath>
+													</defs>
+												</svg>
+											</div>
+
+											<div class="detail-slide__desc">
+												Зарядные станции для гаджетов в коворкинг-беседках
+											</div>
+										</div>
+										<div class="swiper-slide detail-slide">
+											<div class="detail-slide__icon">
+												<svg width="160" height="160" viewBox="0 0 160 160" fill="none"
+													xmlns="http://www.w3.org/2000/svg">
+													<g clip-path="url(#clip0_4809_35)">
+														<path
+															d="M133.333 33.3333V26.6667C133.333 23 130.333 20 126.667 20H113.333C109.667 20 106.667 23 106.667 26.6667V33.3333H100V60C100 63.6667 103 66.6667 106.667 66.6667H113.333V113.333C113.333 120.667 107.333 126.667 100 126.667C92.6667 126.667 86.6667 120.667 86.6667 113.333V46.6667C86.6667 31.9333 74.7333 20 60 20C45.2667 20 33.3333 31.9333 33.3333 46.6667V93.3333H26.6667C23 93.3333 20 96.3333 20 100V126.667H26.6667V133.333C26.6667 137 29.6667 140 33.3333 140H46.6667C50.3333 140 53.3333 137 53.3333 133.333V126.667H60V100C60 96.3333 57 93.3333 53.3333 93.3333H46.6667V46.6667C46.6667 39.3333 52.6667 33.3333 60 33.3333C67.3333 33.3333 73.3333 39.3333 73.3333 46.6667V113.333C73.3333 128.067 85.2667 140 100 140C114.733 140 126.667 128.067 126.667 113.333V66.6667H133.333C137 66.6667 140 63.6667 140 60V33.3333H133.333Z"
+															fill="black" />
+													</g>
+													<defs>
+														<clipPath id="clip0_4809_35">
+															<rect width="160" height="160" fill="white" />
+														</clipPath>
+													</defs>
+												</svg>
+											</div>
+
+											<div class="detail-slide__desc">
+												Зарядные станции для гаджетов в коворкинг-беседках
+											</div>
+										</div>
+										<div class="swiper-slide detail-slide">
+											<div class="detail-slide__icon">
+												<svg width="160" height="160" viewBox="0 0 160 160" fill="none"
+													xmlns="http://www.w3.org/2000/svg">
+													<g clip-path="url(#clip0_4809_35)">
+														<path
+															d="M133.333 33.3333V26.6667C133.333 23 130.333 20 126.667 20H113.333C109.667 20 106.667 23 106.667 26.6667V33.3333H100V60C100 63.6667 103 66.6667 106.667 66.6667H113.333V113.333C113.333 120.667 107.333 126.667 100 126.667C92.6667 126.667 86.6667 120.667 86.6667 113.333V46.6667C86.6667 31.9333 74.7333 20 60 20C45.2667 20 33.3333 31.9333 33.3333 46.6667V93.3333H26.6667C23 93.3333 20 96.3333 20 100V126.667H26.6667V133.333C26.6667 137 29.6667 140 33.3333 140H46.6667C50.3333 140 53.3333 137 53.3333 133.333V126.667H60V100C60 96.3333 57 93.3333 53.3333 93.3333H46.6667V46.6667C46.6667 39.3333 52.6667 33.3333 60 33.3333C67.3333 33.3333 73.3333 39.3333 73.3333 46.6667V113.333C73.3333 128.067 85.2667 140 100 140C114.733 140 126.667 128.067 126.667 113.333V66.6667H133.333C137 66.6667 140 63.6667 140 60V33.3333H133.333Z"
+															fill="black" />
+													</g>
+													<defs>
+														<clipPath id="clip0_4809_35">
+															<rect width="160" height="160" fill="white" />
+														</clipPath>
+													</defs>
+												</svg>
+											</div>
+
+											<div class="detail-slide__desc">
+												Зарядные станции для гаджетов в коворкинг-беседках
+											</div>
+										</div>
+										<div class="swiper-slide detail-slide">
+											<div class="detail-slide__icon">
+												<svg width="160" height="160" viewBox="0 0 160 160" fill="none"
+													xmlns="http://www.w3.org/2000/svg">
+													<g clip-path="url(#clip0_4809_35)">
+														<path
+															d="M133.333 33.3333V26.6667C133.333 23 130.333 20 126.667 20H113.333C109.667 20 106.667 23 106.667 26.6667V33.3333H100V60C100 63.6667 103 66.6667 106.667 66.6667H113.333V113.333C113.333 120.667 107.333 126.667 100 126.667C92.6667 126.667 86.6667 120.667 86.6667 113.333V46.6667C86.6667 31.9333 74.7333 20 60 20C45.2667 20 33.3333 31.9333 33.3333 46.6667V93.3333H26.6667C23 93.3333 20 96.3333 20 100V126.667H26.6667V133.333C26.6667 137 29.6667 140 33.3333 140H46.6667C50.3333 140 53.3333 137 53.3333 133.333V126.667H60V100C60 96.3333 57 93.3333 53.3333 93.3333H46.6667V46.6667C46.6667 39.3333 52.6667 33.3333 60 33.3333C67.3333 33.3333 73.3333 39.3333 73.3333 46.6667V113.333C73.3333 128.067 85.2667 140 100 140C114.733 140 126.667 128.067 126.667 113.333V66.6667H133.333C137 66.6667 140 63.6667 140 60V33.3333H133.333Z"
+															fill="black" />
+													</g>
+													<defs>
+														<clipPath id="clip0_4809_35">
+															<rect width="160" height="160" fill="white" />
+														</clipPath>
+													</defs>
+												</svg>
+											</div>
+
+											<div class="detail-slide__desc">
+												Зарядные станции для гаджетов в коворкинг-беседках
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+
+
+
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+
+	</div>
+	<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
 	<script src="./assets/js/scripts.js" defer></script>
+
 </body>
 
 </html>
