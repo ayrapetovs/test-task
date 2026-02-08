@@ -74,16 +74,14 @@ document.addEventListener("DOMContentLoaded", (event) => {
 
   document.querySelectorAll(".btn-text-swap").forEach(function (btn) {
     const text = btn.querySelector(".btn__text");
-
     const tl = gsap.timeline({ paused: true });
 
-
     tl.to(text, {
-      yPercent: -160,
+      yPercent: -200,
       duration: 0.45
     })
       .set(text, {
-        yPercent: -160
+        yPercent: -200
       })
       .to(text, {
         yPercent: 0,
@@ -93,8 +91,6 @@ document.addEventListener("DOMContentLoaded", (event) => {
       tl.restart();
     });
   });
-
-
 
   //HORIZONT SCROLL
   gsap.registerPlugin(ScrollTrigger);
@@ -160,13 +156,10 @@ document.addEventListener("DOMContentLoaded", (event) => {
     });
   }
 
-
   //SLIDERS
-  // Инициализируем слайдер
   const swiper = new Swiper('.detail-slider', {
     loop: true,
 
-    // Основная пагинация - fraction
     pagination: {
       el: '.custom-pagination',
       type: 'fraction',
